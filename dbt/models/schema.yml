@@ -1,0 +1,9 @@
+version: 2
+models:
+  - name: sdtm_dm
+    description: SDTM-style DM view
+    columns:
+      - name: USUBJID
+        tests: [not_null]
+      - name: AGE
+        tests: [not_null]
